@@ -1,0 +1,20 @@
+{
+  "name": "curies",
+  "package": "curies",
+  "version": "1.0.0",
+  "title": "مكتبة curies — مكتبة curies للغة APL للغة APL",
+  "description": "مكتبة curies للغة APL. كلمات عربية للغة APL تلف حزمة curies.",
+  "entry": "curies_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "curies"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "curies"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-curies"
+}
